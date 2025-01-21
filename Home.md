@@ -21,7 +21,7 @@ To use the tool, please follow the instructions to download the required files a
   - Ensemble PRS combining PRS trained by different methods
 
   2.2. Single-Ancestry PRS Modeling with PPS-CS
-  - PRS-CS
+  - PRS-CS-pseudo
   - PRS-CS-auto
 
   2.3. Single-Ancestry Analysis with Tuning-Parameter-Free Methods
@@ -29,9 +29,9 @@ To use the tool, please follow the instructions to download the required files a
   - DBSLMM
 
 3. Multi-Ancestry Analysis with Pseudo Training
-  - PROSPER
-  - MUSSEL
-  - PRS-CSx
+  - PROSPER-pseudo
+  - MUSSEL-pseudo
+  - PRS-CSx-pseudo
 
 </br>
 
