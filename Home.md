@@ -1,13 +1,13 @@
 Welcome to the PennPRS Offline Pipeline wiki page!
 
-# Overview
+## Overview
 
 On this Github page, we present the offline version of [PennPRS](https://pennprs.org/), a cloud-based platform dedicated to online PRS model training.
 
 To use the tool, please follow the instructions to download the required files and try our example code for different pipelines supported. Please refer to the paper or contact our team at pennprs@googlegroups.com for details.
 
 
-# Contents
+## Contents
 
 1. Installation
 
