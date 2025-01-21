@@ -40,7 +40,7 @@ The pipeline supports GWAS summary data-based PRS model development for:
   2. Five [super populations](https://useast.ensembl.org/Help/View?id=171): European (EUR), African/African America (AFR), Hispanic/Latino/Admixed American (AMR), East Asian (EAS), and South Asian (SAS).
   
 ## Version History
-- [ ] __January 15, 2025:__  The PennPRS offline pipeline was made available on Github.
+- [ ] __January, 2025:__  The PennPRS offline pipeline was made available on Github.
 </br>
 
 
