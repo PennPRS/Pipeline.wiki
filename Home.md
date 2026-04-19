@@ -36,26 +36,9 @@ To use the tool, please follow the instructions to download the required files a
   - MUSSEL-pseudo
   - PRS-CSx-pseudo
 
-4. Test Examples
- 
-  4.1. Overview
-  
-  4.2. Single-Ancestry Pseudo Training with C+T, LDpred2, and lassosum2
+4. Model Evaluation with Individual-Level Data
 
-  4.3. Single-Ancestry PRS Training with PPS-CS
-  - PRS-CS-pseudo
-  - PRS-CS-auto
-
-  4.4. Single-Ancestry with Other Tuning-Parameter-Free Methods
-  - LDpred2-auto
-  - DBSLMM
-
-  4.5. Multi-Ancestry Analysis with Pseudo Training
-  - PROSPER-pseudo
-  - MUSSEL-pseudo
-  - PRS-CSx-pseudo
-  
-  5. Test Examples
+5. Test Examples
   
   5.1. Single-Ancestry Pseudo Training
   - C+T-pseudo
