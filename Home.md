@@ -8,6 +8,8 @@ On this Github page, we present the offline version of [PennPRS](https://pennprs
 The pipeline supports GWAS summary data-based PRS development with approximately 1.2 million [HapMap3](https://www.broadinstitute.org/medical-and-population-genetics/hapmap-3) SNPs for five [super populations](https://useast.ensembl.org/Help/View?id=171): European (EUR), African/African America (AFR), Hispanic/Latino/Admixed American (AMR), East Asian (EAS), and South Asian (SAS).<br>
   
   
+A test runner configuration is provided for users to easily test all examples provided on this wiki page in their local environment. To conduct an automated testing, please follow the instructions on the [test-runner](./test-runner/) page.
+</br>
   
 To use the tool, please follow the instructions to download the required files and try our example code for different pipelines supported. Please refer to the paper or contact our team at pennprs@googlegroups.com for details.
 
@@ -89,3 +91,4 @@ Please report questions and bugs on the Issues page or contact us at pennprs@goo
 
 ## Citation
 Jin, J., Li, B., Wang, X., Yang, X., Li, Y., Wang, R., Ye, C., Shu, J., Fan, Z., Xue, F. and Ge, T., 2025. PennPRS: a centralized cloud computing platform for efficient polygenic risk score training in precision medicine. medRxiv, 2025-02. [Link](https://www.medrxiv.org/content/10.1101/2025.02.07.25321875v1)
+
